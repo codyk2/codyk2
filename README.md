@@ -15,20 +15,16 @@
 
 ### What I'm Working On
 
-- **Incoming Software Engineer @ SpaceX** — Test Reliability team (McGregor, TX) · Summer 2026
-- **Undergraduate Researcher @ Baylor SMART Hub** — Dynamic Spectrum Access systems for military radar protection in the 3.1–3.45 GHz band
-- **ECS Ambassador** — Baylor School of Engineering & Computer Science
+- **Software Engineer @ SpaceX** — Test Reliability team (McGregor, TX) · Summer 2026 - present
 
 ### Experience
 
-**Software Engineering Co-op · Keysight Technologies** · *May 2025 – Aug 2025*  
+**Software Engineering Co-op · Keysight Technologies** 
 Built an open-source Particle Swarm Optimization framework for RF circuit design automation and a 3D Smith tube visualization tool for real-time optimization analysis.
 
-**Undergraduate Researcher · Baylor SMART Hub** · *June 2025 – Present*  
+**Undergraduate Researcher · Baylor SMART Hub** 
 Developed a Django-based Dynamic Spectrum Access system with real-time interference mapping, CBRS messaging, and spectrum waterfall displays for military radar protection.
 
-**ECS Ambassador · Baylor School of Engineering & Computer Science** · *Nov 2024 – Present*  
-Represent the school at recruitment events and help plan major recruiting initiatives including Invitation to Excellence and Distinguished Scholars Day.
 
 ### Tech Stack
 
