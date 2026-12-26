@@ -1,63 +1,14 @@
-<div align="center">
+# Cody Kandarian
 
-![Profile Views](https://komarev.com/ghpvc/?username=codyk2&color=blue&style=flat-square&label=Profile+Views)
+I'm a software engineering intern at SpaceX, at the rocket engine test facility in McGregor, Texas. I'm also a senior studying data science at Baylor, graduating in 2027.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Cody+Kandarian;Data+Science+%40+Baylor+University;Incoming+Software+Engineer+%40+SpaceX;Building+Systems+That+Matter)](https://git.io/typing-svg)
+Before that, I was a software engineering intern at Keysight Technologies and researched spectrum sharing for military radar at Baylor's SMART Hub.
 
-**Data Science @ Baylor University '27** · Mathematics & Business Administration
+## Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://linkedin.com/in/cody-kandarian)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=Gmail&logoColor=white)](mailto:cody_kandarian1@baylor.edu)
+- **[F1 race winner predictor](https://github.com/codyk2/f1-winner-predictor)**: gives every driver a win probability before each Grand Prix. On the 2025 season it picked 15 of 24 winners. Always picking the pole sitter got 16, too close to separate on one season.
+- **[FaceGuard](https://github.com/codyk2/faceguard)**: face login that checks for a match, a deepfake and a live person. Built with Raleigh Tognela. I did the face matching and the backend. On 6,000 pairs of test photos, matching made no false accepts and rejected 1.1% of genuine pairs.
 
-</div>
+I mostly work in Python, TypeScript and SQL.
 
----
-
-### What I'm Working On
-
-- **Software Engineer @ SpaceX** — Test Reliability team (McGregor, TX) · Summer 2026 - present
-
-### Experience
-
-**Software Engineering Co-op · Keysight Technologies** 
-Built an open-source Particle Swarm Optimization framework for RF circuit design automation and a 3D Smith tube visualization tool for real-time optimization analysis.
-
-**Undergraduate Researcher · Baylor SMART Hub** 
-Developed a Django-based Dynamic Spectrum Access system with real-time interference mapping, CBRS messaging, and spectrum waterfall displays for military radar protection.
-
-
-### Tech Stack
-
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=R&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=MySQL&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black)
-
-**Frameworks**  
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=Django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=FastAPI&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=Express&logoColor=white)
-
-**Libraries**  
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=NumPy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=TensorFlow&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=SciPy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=flat-square&logo=Python&logoColor=white)
-
-**Cloud & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon-AWS&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=Microsoft-Azure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=Google-Cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=GitHub-Actions&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=PostgreSQL&logoColor=white)
-
-
-
+[Website](https://codykandarian.com) · [LinkedIn](https://www.linkedin.com/in/cody-kandarian) · [Email](mailto:cody_kandarian1@baylor.edu)
